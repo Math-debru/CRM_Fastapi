@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- Environnements Virtuels ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# --- Variables d'Environnement (CRUCIAL) ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Base de données ---
+# On ignore les fichiers SQLite locaux pour ne pas écraser la base des autres
+*.sqlite3
+*.db
+*.db-journal
+*.sqlite
+
+# --- IDE / Éditeurs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Divers ---
+.DS_Store
+Thumbs.db
+
+# Alembic
+alembic/versions/__pycache__/
+

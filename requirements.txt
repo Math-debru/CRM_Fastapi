@@ -1,0 +1,22 @@
+# --- Web Framework & Server ---
+fastapi==0.135.2
+uvicorn==0.42.0
+python-multipart==0.0.22
+
+# --- Database & Migrations ---
+SQLAlchemy==2.0.48
+alembic==1.18.4
+
+# --- Security & Auth ---
+python-jose[cryptography]==3.5.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.2.2
+email-validator==2.3.0
+
+# --- Validation & Settings ---
+pydantic==2.12.5
+pydantic-settings==2.13.1
+
+# --- Testing & Development ---
+pytest==9.0.2
+httpx==0.28.1
